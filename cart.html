@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Online Book Store</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 Online Book Store</h1>
+        <p>Shopping Cart</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="buy.html">Buy</a>
+        <a href="cart.html">Cart 🛒</a>
+    </nav>
+
+    <main>
+
+        <h2>Your Cart</h2>
+
+        <section id="cartItems">
+
+            <div class="cart-item">
+                <h3>Selected Book</h3>
+                <p>Book: <span id="bookName">Web Development</span></p>
+                <p>Price: ₹<span id="bookPrice">299</span></p>
+
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity"
+                       value="1" min="1">
+
+                <br><br>
+
+                <button type="button" onclick="removeItem()">
+                    Remove
+                </button>
+            </div>
+
+        </section>
+
+        <section>
+            <h2>Order Summary</h2>
+
+            <p>Subtotal: ₹<span id="subtotal">299</span></p>
+            <p>Delivery: Free</p>
+
+            <hr>
+
+            <h2>Total: ₹<span id="total">299</span></h2>
+
+            <button type="button" onclick="goToOrder()">
+                Proceed to Order
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Online Book Store. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
